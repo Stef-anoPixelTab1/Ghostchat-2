@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ch_messages">Messaggi</string>
+    <string name="ch_calls">Chiamate in arrivo</string>
+    <string name="ch_ongoing">Chiamata in corso</string>
+    <string name="incoming_call">Chiamata in arrivo</string>
+    <string name="incoming_video">Videochiamata in arrivo</string>
+    <string name="call_ongoing">Chiamata in corso</string>
+</resources>
