@@ -37,7 +37,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.core.content.ContextCompat
 import coil.compose.AsyncImage
-import com.ghostchat.app.*
+import com.ghostchat.app.Strings
 
 private val TABS = setOf("list", "archived", "add", "settings")
 
