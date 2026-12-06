@@ -35,7 +35,7 @@ class MainActivity : ComponentActivity() {
         if (i?.getBooleanExtra("call", false) == true) sv.onResume()
     }
 
-    override fun onNewIntent(intent: android.content.Intent?) {
+    override fun onNewIntent(intent: android.content.Intent) {
         super.onNewIntent(intent)
         handle(intent)
     }
